@@ -1,0 +1,9 @@
+Dans ce checkpoint, nous avons créé une application React appelée Todo Application (application pour une Todolist).
+L’application contient plusieurs composants : App, TodoList et TodoItem.
+Nous avons utilisé useState pour gérer l’état des tâches et props pour envoyer les données entre les composants.
+L’application permet :
+.d’ajouter une tâche
+.de marquer une tâche comme terminée (✓)
+.de supprimer une tâche (Remove)
+Ensuite, nous avons utilisé React Developer Tools pour inspecter les composants, les props et le state.
+Enfin, nous avons testé l’application pour vérifier que tout fonctionne correctement.(tous les contrôles et les tests réalisés sont visibles dans les captures d'écran.
